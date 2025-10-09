@@ -19,7 +19,7 @@ public class ControlCliente {
     PreparedStatement ps;
     ResultSet rs;
 
-    //Método para insertar en la tabla
+    //Método para insertar en la tabla de cliente
     public void insertarCliente(String nombre) {
         String sql = "insert into cliente(nombre) VALUES (?)";
 

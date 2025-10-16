@@ -80,6 +80,7 @@ public class ControlCliente {
                 JOptionPane.showMessageDialog(null, "Error al cargar clientes: " + e.getMessage());
             }
         }
+        //comentario
         return lista;
     }
 }

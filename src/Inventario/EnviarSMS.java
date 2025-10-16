@@ -7,9 +7,7 @@ import java.util.Random;
 
 public class EnviarSMS {
     //Datos de la cuenta de la plataforma Twilio
-    public static final String ACCOUNT_SID = "ACe0e9e33c4ea1291fa48e5ff59dc000dc";
-    public static final String AUTH_TOKEN = "6e0613447904330bb5a41fcefa694590";
-    public static final String TWILIO_NUMBER = "+15803252842";
+    
 
     //Método para enviar mensaje
     public static void enviarCodigo(String telefonoDestino, String codigo) {
